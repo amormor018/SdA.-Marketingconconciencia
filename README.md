@@ -1,0 +1,2 @@
+# SdA.-Marketingconconciencia
+Situación de Aprendizaje (SdA) centrada en la economía circular y el marketing estratégico para 2º de Bachillerato (Empresa y Diseño de Modelos de Negocios).El alumnado asume el reto de diseñar un producto de Upcycling y desarrollar su Marketing Mix integral. El proyecto culmina con el lanzamiento de una propuesta comercial ficticia integrada en la estructura de una empresa real de la provincia de Málaga, conectando los saberes básicos con el tejido productivo local y los Objetivos de Desarrollo Sostenible (ODS).
